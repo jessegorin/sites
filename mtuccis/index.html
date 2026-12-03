@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<title>M'tucci's Analytics | Chowly</title>
+<meta name="description" content="Website traffic, online ordering and Google Ads results for M'tucci's, October and November 2026.">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+
+  :root {
+    --navy-deep:       #020817;
+    --heading-navy:    #0a2540;
+    --brand-blue:      #1B51A4;
+    --accent-blue:     #3B82F6;
+    --accent-cyan:     #06B6D4;
+    --sky:             #38bdf8;
+    --yellow:          #F9E11C;
+
+    --text-primary:    #0a1628;
+    --text-body:       #3b4563;
+    --text-muted:      #6b7a99;
+
+    --surface:         #ffffff;
+    --surface-raised:  #f8f9fc;
+    --surface-cool:    #f0f3fa;
+    --border:          #e2e8f0;
+    --border-subtle:   #eef2f7;
+
+    --bar-a:           #1B51A4;
+    --bar-b:           #06B6D4;
+    --bar-track:       #eef2f7;
+    --up:              #0f7a4a;
+    --down:            #b42318;
+
+    --page-bg:         linear-gradient(180deg, #ffffff 0%, #f8f9fc 30%, #f0f3fa 68%, #ffffff 100%);
+
+    --font-heading: Lato, "Lato Regular", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --text-primary:   #f2f6ff;
+      --text-body:      #c3cfe6;
+      --text-muted:     #93a3c2;
+      --heading-navy:   #eaf1ff;
+      --brand-blue:     #7fb0ff;
+      --accent-blue:    #7fb0ff;
+      --surface:        #0a1428;
+      --surface-raised: #0d1a33;
+      --surface-cool:   #101f3c;
+      --border:         #1e3157;
+      --border-subtle:  #182848;
+      --bar-a:          #5b93f0;
+      --bar-b:          #22c3dd;
+      --bar-track:      #182848;
+      --up:             #4fd18b;
+      --down:           #ff8a80;
+      --page-bg:        linear-gradient(180deg, #050b18 0%, #0a1428 35%, #0c1a33 70%, #050b18 100%);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --text-primary:   #f2f6ff;
+    --text-body:      #c3cfe6;
+    --text-muted:     #93a3c2;
+    --heading-navy:   #eaf1ff;
+    --brand-blue:     #7fb0ff;
+    --accent-blue:    #7fb0ff;
+    --surface:        #0a1428;
+    --surface-raised: #0d1a33;
+    --surface-cool:   #101f3c;
+    --border:         #1e3157;
+    --border-subtle:  #182848;
+    --bar-a:          #5b93f0;
+    --bar-b:          #22c3dd;
+    --bar-track:      #182848;
+    --up:             #4fd18b;
+    --down:           #ff8a80;
+    --page-bg:        linear-gradient(180deg, #050b18 0%, #0a1428 35%, #0c1a33 70%, #050b18 100%);
+  }
+
+  body { background: var(--surface); }
+
+  .page {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    background: var(--page-bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  .page h1, .page h2, .page h3 {
+    font-family: var(--font-heading);
+    color: var(--heading-navy);
+    text-wrap: balance;
+    margin: 0;
+  }
+  .page p { margin: 0; }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding-inline: 28px; }
+
+  .eyebrow {
+    font-size: 11px; font-weight: 800; letter-spacing: 1.6px;
+    text-transform: uppercase; color: var(--accent-blue);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative; overflow: hidden; isolation: isolate;
+    background: linear-gradient(165deg, #020817 0%, #001131 34%, #001f52 66%, #0c2d6b 100%);
+    padding: 60px 0 64px;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; opacity: 0.035; z-index: -1;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.9) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.9) 1px, transparent 1px);
+    background-size: 58px 58px;
+  }
+  .hero::after {
+    content: ""; position: absolute; width: 620px; height: 620px; right: -160px; top: -240px;
+    border-radius: 50%; z-index: -1; filter: blur(60px);
+    background: radial-gradient(circle, rgba(59,130,246,0.22) 0%, transparent 70%);
+  }
+  .hero .eyebrow { color: var(--sky); }
+  .hero h1 {
+    font-size: 2.8rem; font-weight: 900; line-height: 1.08; letter-spacing: -0.02em;
+    color: #ffffff; margin: 14px 0 16px;
+  }
+  .hero-lede { font-size: 1.05rem; color: rgba(255,255,255,0.72); max-width: 60ch; }
+
+  .kpis {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 36px;
+  }
+  .kpi {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px; padding: 18px 18px 16px;
+  }
+  .kpi-value { font-family: var(--font-heading); font-weight: 900; font-size: 1.9rem; color: #fff; line-height: 1.1; }
+  .kpi-label { font-size: 0.84rem; color: rgba(255,255,255,0.68); margin-top: 6px; }
+  .kpi-delta { font-size: 0.78rem; color: rgba(255,255,255,0.55); margin-top: 4px; }
+
+  /* ---------- SECTIONS ---------- */
+  .section { padding: 52px 0; }
+  .section + .section { padding-top: 8px; }
+  .section-head { margin-bottom: 22px; }
+  .section-head h2 { font-size: 1.75rem; font-weight: 900; margin-top: 8px; }
+  .section-head .intro { margin-top: 10px; max-width: 70ch; }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 24px; box-shadow: 0 1px 2px rgba(10,22,40,0.04);
+    position: relative; overflow: hidden;
+  }
+  .panel::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+    background: linear-gradient(180deg, var(--brand-blue), var(--accent-cyan));
+  }
+  .panel h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 14px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid-2 + .panel, .panel + .panel, .panel + .grid-2 { margin-top: 18px; }
+
+  /* tables */
+  .tbl-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+  th, td { padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; white-space: normal; }
+  thead th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); font-weight: 700; }
+  tbody td:first-child { color: var(--text-primary); font-weight: 600; }
+  tfoot td { font-weight: 800; color: var(--text-primary); border-bottom: 0; border-top: 2px solid var(--border); }
+  .up { color: var(--up); font-weight: 700; }
+  .down { color: var(--down); font-weight: 700; }
+  .muted { color: var(--text-muted); }
+  .new { color: var(--accent-blue); font-weight: 700; }
+
+  /* paired bars */
+  .legend { display: flex; gap: 16px; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 12px; }
+  .legend span::before {
+    content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px;
+    margin-right: 6px; vertical-align: -1px; background: var(--bar-a);
+  }
+  .legend span.b::before { background: var(--bar-b); }
+  .bars { display: grid; gap: 14px; }
+  .brow-label { font-size: 0.86rem; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+  .bline { display: grid; grid-template-columns: 1fr 64px; align-items: center; gap: 10px; margin-top: 3px; }
+  .btrack { height: 12px; background: var(--bar-track); border-radius: 6px; overflow: hidden; }
+  .bfill { height: 100%; border-radius: 6px; background: var(--bar-a); }
+  .bfill.b { background: var(--bar-b); }
+  .bval { font-size: 0.82rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--text-body); }
+
+  /* weekly column chart */
+  .cols { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; align-items: end; height: 220px; padding-top: 8px; }
+  .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .col-val { font-size: 0.84rem; font-weight: 800; color: var(--text-primary); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .col-bar { width: 100%; max-width: 72px; border-radius: 8px 8px 3px 3px; background: linear-gradient(180deg, var(--accent-cyan), var(--brand-blue)); }
+  .col-bar.partial { opacity: 0.45; }
+  .col-labels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 8px; }
+  .col-labels div { text-align: center; font-size: 0.78rem; color: var(--text-muted); line-height: 1.35; }
+  .col-labels b { display: block; color: var(--text-primary); font-size: 0.82rem; }
+
+  /* discussion cards */
+  .talk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .tcard {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+    border-top: 4px solid var(--brand-blue);
+  }
+  .tcard .kicker { font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--accent-blue); }
+  .tcard h3 { font-size: 1.08rem; font-weight: 800; margin: 8px 0 10px; }
+  .tcard p { font-size: 0.94rem; }
+  .tcard p + p { margin-top: 10px; }
+
+  .notes { font-size: 0.82rem; color: var(--text-muted); }
+  .notes ul { margin: 8px 0 0; padding-left: 18px; }
+  .notes li + li { margin-top: 4px; }
+
+  footer.foot { padding: 28px 0 44px; text-align: center; font-size: 0.8rem; color: var(--text-muted); }
+
+  @media (max-width: 860px) {
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .grid-2, .talk { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2.2rem; }
+  }
+  @media (max-width: 520px) {
+    .wrap { padding-inline: 16px; }
+    .kpi-value { font-size: 1.5rem; }
+    .cols, .col-labels { gap: 6px; }
+    .panel { padding: 18px; }
+    th, td { padding: 8px 6px; }
+  }
+
+  @media print {
+    .page { background: #ffffff; }
+    .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .section { padding: 26px 0; }
+    .panel, .tcard, .kpi { page-break-inside: avoid; }
+    .bfill, .col-bar { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Analytics review &middot; October and November 2026</p>
+      <h1>M'tucci's website, ordering and Google Ads</h1>
+      <p class="hero-lede">
+        How people found mtuccis.com over the last two months, how many of them ordered online,
+        and what the Google Ads for all four restaurants did in their first month (November 3 to December 1).
+      </p>
+
+      <div class="kpis">
+        <div class="kpi">
+          <div class="kpi-value">17,378</div>
+          <p class="kpi-label">Website visits in November</p>
+          <p class="kpi-delta">18,259 in October</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-value">512</div>
+          <p class="kpi-label">Online orders in November</p>
+          <p class="kpi-delta">560 in October</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-value">$29,387</div>
+          <p class="kpi-label">Online ordering sales in November</p>
+          <p class="kpi-delta">$32,183 in October</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-value">1,276</div>
+          <p class="kpi-label">Google Ads clicks, first month</p>
+          <p class="kpi-delta">$579.78 spent across 4 locations</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ WEBSITE TRAFFIC ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Website traffic</p>
+        <h2>Where visitors came from</h2>
+        <p class="intro">
+          Almost all traffic comes from two places: people typing the address or using a bookmark (Direct),
+          and people finding you on Google. November was the first month with Google Ads running and the first
+          month with real traffic from email.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Visits by source</h3>
+          <div class="legend"><span>October</span><span class="b">November</span></div>
+          <div class="bars">
+            <div>
+              <div class="brow-label">Direct</div>
+              <div class="bline"><div class="btrack"><div class="bfill" style="width:100%"></div></div><div class="bval">9,473</div></div>
+              <div class="bline"><div class="btrack"><div class="bfill b" style="width:91%"></div></div><div class="bval">8,619</div></div>
+            </div>
+            <div>
+              <div class="brow-label">Google (free listing)</div>
+              <div class="bline"><div class="btrack"><div class="bfill" style="width:91.7%"></div></div><div class="bval">8,689</div></div>
+              <div class="bline"><div class="btrack"><div class="bfill b" style="width:78.6%"></div></div><div class="bval">7,448</div></div>
+            </div>
+            <div>
+              <div class="brow-label">Google Ads</div>
+              <div class="bline"><div class="btrack"><div class="bfill" style="width:0.3%"></div></div><div class="bval">2</div></div>
+              <div class="bline"><div class="btrack"><div class="bfill b" style="width:10.4%"></div></div><div class="bval">988</div></div>
+            </div>
+            <div>
+              <div class="brow-label">Email</div>
+              <div class="bline"><div class="btrack"><div class="bfill" style="width:0.3%"></div></div><div class="bval">9</div></div>
+              <div class="bline"><div class="btrack"><div class="bfill b" style="width:2%"></div></div><div class="bval">187</div></div>
+            </div>
+            <div>
+              <div class="brow-label">Facebook / Instagram</div>
+              <div class="bline"><div class="btrack"><div class="bfill" style="width:0.9%"></div></div><div class="bval">86</div></div>
+              <div class="bline"><div class="btrack"><div class="bfill b" style="width:1.3%"></div></div><div class="bval">126</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Share of all visits</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Source</th><th>Oct</th><th>Nov</th></tr></thead>
+              <tbody>
+                <tr><td>Direct</td><td>51.9%</td><td>49.6%</td></tr>
+                <tr><td>Google (free listing)</td><td>47.6%</td><td>42.9%</td></tr>
+                <tr><td>Google Ads</td><td class="muted">0.0%</td><td>5.7%</td></tr>
+                <tr><td>Email</td><td class="muted">0.0%</td><td>1.1%</td></tr>
+                <tr><td>Facebook / Instagram</td><td>0.5%</td><td>0.7%</td></tr>
+              </tbody>
+              <tfoot><tr><td>Total visits</td><td>18,259</td><td>17,378</td></tr></tfoot>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ONLINE ORDERING ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Online ordering</p>
+        <h2>Visits to the ordering pages, and the orders they turned into</h2>
+        <p class="intro">
+          An "ordering visit" is any visit that reached one of the four restaurants' online ordering pages.
+          The average order was about $57 in both months.
+        </p>
+      </div>
+
+      <div class="panel">
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr><th>Source</th><th>Ordering visits Oct</th><th>Nov</th><th>Orders Oct</th><th>Nov</th><th>Sales Oct</th><th>Nov</th><th>Order rate Nov</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Direct</td><td>2,269</td><td>2,119</td><td>333</td><td>312</td><td>$19,357</td><td>$17,934</td><td>14.7%</td></tr>
+              <tr><td>Google (free listing)</td><td>2,132</td><td>1,911</td><td>225</td><td class="down">161</td><td>$12,736</td><td class="down">$9,374</td><td>8.4%</td></tr>
+              <tr><td>Google Ads</td><td class="muted">2</td><td>914</td><td class="muted">0</td><td class="new">37</td><td class="muted">$0</td><td class="new">$2,062</td><td>4.0%</td></tr>
+              <tr><td>Email</td><td>9</td><td>187</td><td>0</td><td>1</td><td>$0</td><td>$11</td><td>0.5%</td></tr>
+              <tr><td>Facebook / Instagram</td><td>11</td><td>11</td><td>2</td><td>0</td><td>$90</td><td>$0</td><td class="muted">n/a</td></tr>
+              <tr><td>Mobile app &amp; other</td><td>0</td><td>6</td><td>0</td><td>1</td><td>$0</td><td>$5</td><td class="muted">n/a</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td>Total</td><td>4,423</td><td>5,148</td><td>560</td><td>512</td><td>$32,183</td><td>$29,387</td><td>9.9%</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <p class="notes" style="margin-top:12px">Order rate = orders &divide; ordering visits. October's overall rate was 12.7%.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GOOGLE ADS ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Google Ads</p>
+        <h2>First month of ads, November 3 to December 1</h2>
+        <p class="intro">
+          Each restaurant has its own campaign at $5 a day, shown to people within about 3 miles of that location.
+          Across all four: 7,896 times shown, 1,276 clicks (16% of people who saw an ad clicked), $0.45 per click,
+          $579.78 total. Ad visitors placed 37 orders worth $2,062 on the ordering pages, about $3.56 in sales for every $1 spent.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Clicks by week</h3>
+          <div class="cols" role="img" aria-label="Weekly Google Ads clicks: 145, 361, 360, 317, 93">
+            <div class="col"><div class="col-val">145</div><div class="col-bar partial" style="height:40%"></div></div>
+            <div class="col"><div class="col-val">361</div><div class="col-bar" style="height:100%"></div></div>
+            <div class="col"><div class="col-val">360</div><div class="col-bar" style="height:99.7%"></div></div>
+            <div class="col"><div class="col-val">317</div><div class="col-bar" style="height:87.8%"></div></div>
+            <div class="col"><div class="col-val">93</div><div class="col-bar partial" style="height:25.8%"></div></div>
+          </div>
+          <div class="col-labels">
+            <div><b>Nov 3&ndash;8</b>$125</div>
+            <div><b>Nov 9&ndash;15</b>$147</div>
+            <div><b>Nov 16&ndash;22</b>$136</div>
+            <div><b>Nov 23&ndash;29</b>$136</div>
+            <div><b>Nov 30&ndash;Dec 1</b>$35</div>
+          </div>
+          <p class="notes" style="margin-top:12px">Faded bars are partial weeks. Dollar figure under each week is ad spend.</p>
+        </div>
+
+        <div class="panel">
+          <h3>By restaurant</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Restaurant</th><th>Clicks</th><th>Spend</th><th>Orders Google counted</th></tr></thead>
+              <tbody>
+                <tr><td>Bar Roma</td><td>322</td><td>$144.57</td><td>11.5</td></tr>
+                <tr><td>Italian</td><td>315</td><td>$145.46</td><td>17.5</td></tr>
+                <tr><td>Twenty-Five</td><td>320</td><td>$145.30</td><td>10</td></tr>
+                <tr><td>Moderno</td><td>319</td><td>$144.45</td><td>24</td></tr>
+              </tbody>
+              <tfoot><tr><td>Total</td><td>1,276</td><td>$579.78</td><td>63</td></tr></tfoot>
+            </table>
+          </div>
+          <p class="notes" style="margin-top:12px">
+            Google counts an order when someone who clicked an ad reaches the order confirmation page, even on a later visit,
+            so its count (63) runs higher than the 37 orders our site data ties directly to an ad visit.
+            Fractions come from Google splitting credit when a diner clicked more than one ad.
+          </p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>What people searched before clicking an ad</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Search</th><th>Clicks</th></tr></thead>
+            <tbody>
+              <tr><td>"m tucci's"</td><td>364</td></tr>
+              <tr><td>"m tucci's menu"</td><td>119</td></tr>
+              <tr><td>Twenty-Five by name (e.g. "m tucci's twenty five menu", "mtucci 25")</td><td>72</td></tr>
+              <tr><td>"mtucci"</td><td>63</td></tr>
+              <tr><td>Bar Roma by name (e.g. "m tucci's bar roma menu")</td><td>54</td></tr>
+              <tr><td>Moderno by name (e.g. "m tucci's moderno menu")</td><td>44</td></tr>
+              <tr><td>"mtucci menu"</td><td>39</td></tr>
+              <tr><td>Rio Rancho by name (e.g. "m tucci's menu rio rancho")</td><td>24</td></tr>
+              <tr><td>Catering ("m tucci's catering")</td><td>15</td></tr>
+              <tr><td>Misspellings ("matteucci restaurant albuquerque", "mattucci's")</td><td>12</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="notes" style="margin-top:12px">Top searches by clicks. Roughly 95% of all ad clicks came from searches that included the M'tucci's name.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DISCUSSION ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">For Thursday</p>
+        <h2>What the numbers point to</h2>
+      </div>
+
+      <div class="talk">
+        <article class="tcard">
+          <span class="kicker">Google overall</span>
+          <h3>Ads mostly reached people already looking for you</h3>
+          <p>
+            Counting the free listing and the ads together, Google sent 225 orders ($12,736) in October and
+            198 orders ($11,436) in November. The ads brought in 37 orders, but free-listing orders fell by 64.
+          </p>
+          <p>
+            Since almost every ad click was a search for M'tucci's by name, many of these diners would likely have
+            found you through the free listing anyway.
+          </p>
+        </article>
+
+        <article class="tcard">
+          <span class="kicker">Option to discuss</span>
+          <h3>Reach people who haven't picked a restaurant yet</h3>
+          <p>
+            The ads could put more of the budget toward searches like "italian restaurant albuquerque",
+            "pizza rio rancho" or "catering albuquerque", and less toward searches for the M'tucci's name.
+            Those are the diners the free listing doesn't already bring in.
+          </p>
+        </article>
+
+        <article class="tcard">
+          <span class="kicker">Option to discuss</span>
+          <h3>Let Google see real order values</h3>
+          <p>
+            Right now Google Ads records every order as $1, so it can count orders but not sales.
+            Passing the actual order total would let Google report the true return on ad spend and favor the
+            searches that lead to bigger orders.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap notes">
+      <strong>About this data</strong>
+      <ul>
+        <li>Website and ordering figures come from Chowly's site analytics, which starts October 1, 2026. Months are calendar months.</li>
+        <li>Google Ads figures come from the Google Ads account for November 3 through December 1, 2026.</li>
+        <li>November includes the Thanksgiving holiday.</li>
+        <li>"Google (free listing)" means unpaid Google Search and Maps results. "Direct" includes typed addresses, bookmarks and links from apps that don't pass along where the visitor came from.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="foot">Prepared by Chowly for M'tucci's &middot; December 2026</footer>
+</div>
+</body>
+</html>
